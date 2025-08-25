@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="short icon" href="image/short_icon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+      integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body>
+    <div class="hero">
+      <div class="login_form">
+        <h1>Login</h1>
+
+        <form class="input_box">
+          <input type="text" class="field" placeholder="User Name" />
+          <input
+            type="password"
+            class="field"
+            maxlength="10"
+            placeholder="Password"
+          />
+  
+          <input type="checkbox" class="check_box" />
+          <p>Remember Password</p>
+          <a class="button" href="index.html">Login</a>
+          <!--<button type="submit" class="submit_btn">Login</button>-->
+          
+          <div class="forgot_pass">
+            Forgot Password?<br>
+            <input type="email" id="forgotemail" placeholder="Email">
+            <button id="forgotbutton" type="submit">Submit</button>
+          </div>
+
+          <div class="social_icon">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-google"></i>
+          </div>
+
+          <div class="tag">
+            <span>New User?</span>
+            <a href="singup.html">Sign Up</a>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- User Registration Form -->
+    <!--<form id="registerForm">
+        <h2>Registration Form</h2>
+        <input type="text" id="regUsername" placeholder="Username">
+        <input type="password" id="regPassword" placeholder="Password">
+        <button type="submit">Register</button>
+    </form>-->
+
+    <!-- Login Form -->
+    <!--<form id="loginForm">
+        <h2>Login Form</h2>
+        <input type="text" id="loginUsername" placeholder="Username">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button type="submit">Login</button>
+    </form>-->
+
+    <!-- Forgot Password Form -->
+    <!--<form id="forgotPasswordForm">
+        <h2>Forgot Password Form</h2>
+        <input type="email" id="forgotEmail" placeholder="Email">
+        <button type="submit">Submit</button>
+    </form>-->
+
+    <!-- Contact Us Form -->
+    <!--<form id="contactForm">
+        <h2>Contact Us Form</h2>
+        <input type="text" id="contactName" placeholder="Name">
+        <input type="email" id="contactEmail" placeholder="Email">
+        <textarea id="contactMessage" placeholder="Message"></textarea>
+        <button type="submit">Submit</button>
+    </form>-->
+
+    <!-- Item Purchasing Form -->
+    <!--<form id="purchaseForm">
+        <h2>Item Purchasing Form</h2>
+        <input type="text" id="itemName" placeholder="Item Name">
+        <input type="number" id="itemQuantity" placeholder="Quantity">
+        <button type="submit">Purchase</button>
+    </form>-->
+
+    <script>
+    $(document).ready(function(){
+        // Click Event
+        $(".button").click(function(){
+            alert("Welcome!");
+        });
+        $("button").click(function(){
+            alert("We will send you an email regarding your account!");
+        });
+
+        // Change Event
+        $("input").change(function(){
+            alert("The input value was changed.");
+        });
+
+        // Mouse Move Event
+        $(document).mousemove(function(){
+            console.log("Mouse pointer moved.");
+        });
+
+        // Keypress Event
+        $(document).keypress(function(){
+            console.log("Key was pressed.");
+        });
+
+        // Focus Event
+        $("input").focus(function(){
+            console.log("Input field is focused.");
+        });
+    });
+    </script>
+</body>
+</html>

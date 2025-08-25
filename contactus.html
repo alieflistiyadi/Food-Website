@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="contactus.css" />
+    <link rel="short icon" href="image/short_icon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+      integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body>
+    <div class="hero">
+        <div class="login_form">
+          <h1>Contact Us</h1>
+  
+          <form class="input_box">
+            <input type="text" id="contactName" class="field" placeholder="Name">
+            <input type="email" id="contactEmail" class="field" placeholder="Email">
+            <textarea id="contactMessage" class="field" placeholder="Message"></textarea>
+            <!--<button type="submit">Submit</button>-->
+            <a class="button" href="index.html">Submit</a>
+          </form>
+        </div>
+    </div>
+    <script>
+        $(document).ready(function(){
+            // Click Event
+            $(".button").click(function(){
+                alert("Thank you for contacting us!");
+            });
+            $("button").click(function(){
+                alert("We will send you an email regarding your account!");
+            });
+
+            // Change Event
+            $("input").change(function(){
+                alert("The input value was changed.");
+            });
+
+            // Mouse Move Event
+            $(document).mousemove(function(){
+                console.log("Mouse pointer moved.");
+            });
+
+            // Keypress Event
+            $(document).keypress(function(){
+                console.log("Key was pressed.");
+            });
+
+            // Focus Event
+            $("input").focus(function(){
+                console.log("Input field is focused.");
+            });
+        });
+    </script>
+</body>
+</html>
